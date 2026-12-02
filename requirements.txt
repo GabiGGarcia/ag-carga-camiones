@@ -1,0 +1,6 @@
+# Librerías externas del proyecto (csv, random, itertools y time son estándar de Python)
+# pandas y matplotlib: versiones mínimas; el proyecto se probó con pandas 3.0.5 y matplotlib 3.11.2
+pandas>=2.0
+matplotlib>=3.7
+# streamlit: solo para la interfaz web (app_camiones.py)
+streamlit>=1.36
